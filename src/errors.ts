@@ -16,3 +16,10 @@ export class DayWrongFormatError extends InvalidInputError {
         super(`The day paramter must be an integer between 1 and ${MAX_SOLUTION}`);
     }
 }
+
+export class SolverNotFoundError extends Error {
+    constructor(day: number) {
+        super(`No solver is available for day ${day}`);
+        this.name = "SolverNotFoundError";
+    }
+}

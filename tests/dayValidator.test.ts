@@ -3,7 +3,7 @@ import { isDay } from '../src/dayValidator';
 
 describe('isDay', () => {
     it.each([1])('is valid for %s', (input) => {
-        expect(isDay(input)).toBe(true);
+        expect(() => isDay(input)).not.toThrow();
     });
 
     it('should throw without input', () => {

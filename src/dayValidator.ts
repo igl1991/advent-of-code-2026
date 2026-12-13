@@ -3,13 +3,11 @@ import type { Day } from "./types";
 
 export const MAX_SOLUTION = 1
 
-export function isDay(input?: unknown): input is Day {
-    if (input === undefined || input === null || Number.isNaN(input)) {
+export function isDay(input?: unknown): asserts input is Day {
+    if (typeof input !== "number" || Number.isNaN(input)) {
         throw new MissingDayError();
     }
-    const inputAsNumber = Number(input);
-    if (!Number.isInteger(inputAsNumber) || inputAsNumber < 1 || inputAsNumber > MAX_SOLUTION) {
+    if (!Number.isInteger(input) || input < 1 || input > MAX_SOLUTION) {
         throw new DayWrongFormatError();
     }
-    return true;
 }
