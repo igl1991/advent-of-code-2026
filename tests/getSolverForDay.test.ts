@@ -1,14 +1,12 @@
 import { getSolverForDay } from "../src/getSolverForDay";
-import { SolverNotFoundError } from "../src/errors";
+import type { Day } from "../src/types";
 
 describe("getSolverForDay", () => {
-    it("loads the solver for a supported day", async () => {
-        const solver = await getSolverForDay(1);
-
-        expect(typeof solver).toBe("function");
-    });
-
-    it("rejects days without a solver", async () => {
-        await expect(getSolverForDay(2)).rejects.toBeInstanceOf(SolverNotFoundError);
-    });
+    it.each<Day>([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12])(
+        "loads the solver for day %s",
+        async (day) => {
+            const solver = await getSolverForDay(day);
+            expect(typeof solver).toBe("function");
+        },
+    );
 });
