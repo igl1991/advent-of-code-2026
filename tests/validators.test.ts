@@ -2,7 +2,7 @@ import { DayWrongFormatError, InvalidInputError, PartWrongFormatError } from '..
 import { isDay, isPart } from '../src/validators';
 
 describe('isDay', () => {
-    it.each([1])('is valid for %s', (input) => {
+    it.each([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12])('is valid for %s', (input) => {
         expect(() => isDay(input)).not.toThrow();
     });
 
