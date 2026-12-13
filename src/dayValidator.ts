@@ -1,5 +1,5 @@
 import { MissingDayError, DayWrongFormatError } from "./errors";
-import { Day } from "./types";
+import type { Day } from "./types";
 
 export const MAX_SOLUTION = 1
 
