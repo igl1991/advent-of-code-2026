@@ -15,7 +15,7 @@
     },
     "sourceMap": true,
     "allowImportingTsExtensions": true,
-    "types": ["jest"]
+    "types": ["jest", "node"]
   },
   "include": ["src/**/*", "tests/**/*"], // Include source and test files
   "exclude": ["node_modules"]        // Exclude node_modules
