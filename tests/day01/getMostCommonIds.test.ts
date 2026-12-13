@@ -1,4 +1,4 @@
-import { getMostCommonIds } from "../../src/day01/getMostCommonIds"
+import { getMostCommonIds } from "../../src/day01/getMostCommonIds";
 
 describe('getMostCommonIds', () => {
     it('should work for example', () => {
