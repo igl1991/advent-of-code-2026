@@ -3,8 +3,8 @@ import type { Day } from "./types";
 
 export const MAX_SOLUTION = 1
 
-export function isDay(input: unknown): input is Day {
-    if (!input || Number.isNaN(input)) {
+export function isDay(input?: unknown): input is Day {
+    if (input === undefined || input === null || Number.isNaN(input)) {
         throw new MissingDayError();
     }
     const inputAsNumber = Number(input);
