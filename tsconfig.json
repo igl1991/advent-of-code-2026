@@ -14,8 +14,9 @@
       "*": ["node_modules/*"]        // Help TypeScript find modules
     },
     "sourceMap": true,
-    "allowImportingTsExtensions": true
+    "allowImportingTsExtensions": true,
+    "types": ["jest"]
   },
-  "include": ["src/**/*"],           // Include all files in the src directory
+  "include": ["src/**/*", "tests/**/*"], // Include source and test files
   "exclude": ["node_modules"]        // Exclude node_modules
 }
