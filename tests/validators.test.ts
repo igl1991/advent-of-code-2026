@@ -1,9 +1,19 @@
-import { DayWrongFormatError, InvalidInputError } from '../src/errors';
-import { isDay } from '../src/dayValidator';
+import { DayWrongFormatError, InvalidInputError, PartWrongFormatError } from '../src/errors';
+import { isDay, isPart } from '../src/validators';
 
 describe('isDay', () => {
     it.each([1])('is valid for %s', (input) => {
         expect(() => isDay(input)).not.toThrow();
+    });
+
+    describe('isPart', () => {
+        it.each([1, 2])('is valid for %s', (input) => {
+            expect(() => isPart(input)).not.toThrow();
+        });
+
+        it.each([undefined, 0, 1.5, 3, '1'])('rejects invalid part %s', (input) => {
+            expect(() => isPart(input)).toThrow(PartWrongFormatError);
+        });
     });
 
     it('should throw without input', () => {

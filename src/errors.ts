@@ -1,4 +1,4 @@
-import { MAX_SOLUTION } from "./dayValidator";
+import { MAX_SOLUTION } from "./validators";
 
 export class InvalidInputError extends Error {
     constructor(message: string) {
@@ -14,6 +14,12 @@ export class MissingDayError extends InvalidInputError {
 export class DayWrongFormatError extends InvalidInputError {
     constructor() {
         super(`The day paramter must be an integer between 1 and ${MAX_SOLUTION}`);
+    }
+}
+
+export class PartWrongFormatError extends InvalidInputError {
+    constructor() {
+        super("The part parameter must be either 1 or 2");
     }
 }
 
