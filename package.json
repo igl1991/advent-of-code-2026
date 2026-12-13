@@ -1,10 +1,10 @@
 {
-  "name": "template-node-ts",
+  "name": "advent-of-code-2026",
   "version": "1.0.0",
   "description": "",
   "repository": {
     "type": "git",
-    "url": "git@github.com:igl1991/template-nodeJs.git"
+    "url": "git@github.com:igl1991/advent-of-code-2026.git"
   },
   "license": "ISC",
   "author": "Isabelle Glasmacher",
