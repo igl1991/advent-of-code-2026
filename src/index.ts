@@ -22,7 +22,7 @@ async function main() {
         const parts: Part[] = requestedPart === undefined ? [1, 2] : [requestedPart];
         const solver = await getSolverForDay(day);
         for (const part of parts) {
-            const result = await solver(day, part);
+            const result = await solver(part);
             console.log("Result for day " + day + ", part " + part + ": " + result);
         }
     } catch (error) {

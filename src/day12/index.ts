@@ -1,5 +1,5 @@
-import type { Day, Part, solveFunction } from "../types";
+import type { Part, solveFunction } from "../types";
 
-export const solve: solveFunction = (_day: Day, _part: Part): string => {
+export const solve: solveFunction = (_part: Part): Promise<string> => {
     throw new Error("The solver for day 12 has not been implemented");
 };
