@@ -1,11 +1,5 @@
-export function countIds(ids: number[]) {
-    const counts = new Map<number, number>();
+import { countItems } from "../countItems";
 
-    for (const id of ids) {
-        counts.set(
-            id,
-            (counts.get(id) ?? 0) + 1
-        );
-    }
-    return counts;
+export function countIds(ids: number[]) {
+    return countItems(ids);
 }
