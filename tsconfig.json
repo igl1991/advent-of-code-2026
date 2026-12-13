@@ -1,20 +1,15 @@
 {
   "compilerOptions": {
     "target": "ESNext",
-    "module": "ESNext",              // This enables ESM in TypeScript
-    "moduleResolution": "node",      // Resolve modules like Node.js does
-    "esModuleInterop": true,         // Ensures compatibility with CommonJS
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "esModuleInterop": true,
     "resolveJsonModule": true,
     "skipLibCheck": true,
-    "strict": true,                  // Strict mode is always a good idea
-    "outDir": "./dist",              // Output directory for compiled files
-    "rootDir": "./src",              // Your TypeScript source files are in the src folder
-    "baseUrl": ".",                  // Set base path for module resolution
-    "paths": {
-      "*": ["node_modules/*"]        // Help TypeScript find modules
-    },
+    "strict": true,
+    "outDir": "./dist",
+    "rootDir": ".",
     "sourceMap": true,
-    "allowImportingTsExtensions": true,
     "types": ["jest", "node"]
   },
   "include": ["src/**/*", "tests/**/*"], // Include source and test files
